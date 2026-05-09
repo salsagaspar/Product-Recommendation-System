@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Product RecSys | Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<style>
+:root{--primary:#8b5cf6;--primary-hover:#7c3aed;--bg:#0a0f1e;--card:#111827;--card2:rgba(17,24,39,0.8);--text:#f8fafc;--muted:#64748b;--accent:#2dd4bf;--border:rgba(255,255,255,0.07);--green:#22c55e;--red:#ef4444;--amber:#f59e0b}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Outfit',sans-serif}
+body{background:var(--bg);background-image:radial-gradient(ellipse at 0% 0%,rgba(139,92,246,.2) 0,transparent 55%),radial-gradient(ellipse at 100% 100%,rgba(45,212,191,.12) 0,transparent 55%);color:var(--text);min-height:100vh;padding:2rem 1.5rem}
+.container{max-width:1100px;margin:0 auto}
+
+/* NAV */
+nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:3rem}
+.logo{font-size:1.3rem;font-weight:900;background:linear-gradient(90deg,#a78bfa,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.nav-badge{background:rgba(139,92,246,.15);border:1px solid rgba(139,92,246,.3);color:#a78bfa;padding:.3rem .9rem;border-radius:999px;font-size:.78rem;font-weight:600}
+
+/* HERO */
+.hero{text-align:center;margin-bottom:3rem;animation:fadeDown .7s ease}
+.hero h1{font-size:clamp(2rem,5vw,3.5rem);font-weight:900;background:linear-gradient(135deg,#a78bfa 0%,#2dd4bf 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;line-height:1.15;margin-bottom:.75rem}
+.hero p{color:var(--muted);font-size:1.1rem;max-width:550px;margin:0 auto}
+
+/* SEARCH */
+.search-wrap{max-width:640px;margin:0 auto 2.5rem;display:flex;gap:.75rem;background:var(--card2);backdrop-filter:blur(12px);padding:1.1rem 1.1rem;border-radius:18px;border:1px solid var(--border);transition:border-color .3s,transform .3s}
+.search-wrap:focus-within{border-color:var(--primary);transform:translateY(-2px)}
+.search-wrap input{flex:1;background:rgba(0,0,0,.3);border:1px solid var(--border);border-radius:10px;padding:.75rem 1rem;color:var(--text);font-size:.95rem;outline:none;transition:border-color .3s}
+.search-wrap input:focus{border-color:var(--primary)}
+.search-wrap input::placeholder{color:var(--muted)}
+.btn{background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;border:none;border-radius:10px;padding:.75rem 1.4rem;font-weight:700;font-size:.9rem;cursor:pointer;white-space:nowrap;transition:opacity .2s,transform .2s}
+.btn:hover{opacity:.9;transform:scale(1.04)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+
+/* QUICK IDs */
+.quick-ids{text-align:center;margin-bottom:2.5rem;color:var(--muted);font-size:.88rem}
+.quick-ids span{color:var(--primary);cursor:pointer;text-decoration:underline;margin:0 .4rem;transition:color .2s}
+.quick-ids span:hover{color:#a78bfa}
+
+/* TOP N */
+.controls-row{display:flex;justify-content:center;align-items:center;gap:1rem;margin-bottom:2.5rem;flex-wrap:wrap}
+.controls-row label{color:var(--muted);font-size:.88rem}
+.controls-row select,.controls-row input[type=range]{background:var(--card);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:.4rem .7rem;font-family:inherit;font-size:.88rem;cursor:pointer}
+#topNVal{color:var(--accent);font-weight:700;min-width:24px;display:inline-block}
+
+/* FILTER BAR */
+.filter-bar{display:none;gap:.75rem;flex-wrap:wrap;align-items:center;margin-bottom:2rem;padding:1rem 1.2rem;background:var(--card2);border:1px solid var(--border);border-radius:14px}
+.filter-bar.visible{display:flex}
+.filter-bar label{color:var(--muted);font-size:.82rem;white-space:nowrap}
+.filter-bar select,.filter-bar input{background:rgba(0,0,0,.35);border:1px solid var(--border);color:var(--text);border-radius:8px;padding:.35rem .7rem;font-family:inherit;font-size:.82rem}
+.filter-bar input{width:90px}
+.btn-ghost{background:transparent;border:1px solid var(--border);color:var(--muted);border-radius:8px;padding:.35rem .8rem;cursor:pointer;font-family:inherit;font-size:.82rem;transition:all .2s}
+.btn-ghost:hover{border-color:var(--primary);color:var(--text)}
+
+/* STATS BAR */
+.stats-bar{display:none;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem;margin-bottom:2rem}
+.stats-bar.visible{display:grid}
+.stat-card{background:var(--card2);border:1px solid var(--border);border-radius:14px;padding:1rem 1.2rem;text-align:center}
+.stat-card .val{font-size:1.6rem;font-weight:900;background:linear-gradient(90deg,#a78bfa,#2dd4bf);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.stat-card .lbl{color:var(--muted);font-size:.8rem;margin-top:.25rem}
+
+/* CHART SECTION */
+.chart-wrap{display:none;background:var(--card2);border:1px solid var(--border);border-radius:18px;padding:1.5rem;margin-bottom:2rem}
+.chart-wrap.visible{display:block}
+.chart-wrap h3{font-size:.95rem;color:var(--muted);margin-bottom:1rem;font-weight:600}
+.chart-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem}
+@media(max-width:600px){.chart-grid{grid-template-columns:1fr}}
+.chart-box{position:relative;height:220px}
+
+/* STATUS */
+.status-msg{text-align:center;margin-bottom:1.5rem;font-size:.9rem;color:var(--accent);font-style:italic;min-height:1.4rem}
+.fallback-note{color:var(--amber)}
+
+/* LOADER */
+.loader{display:none;text-align:center;padding:3rem}
+.spinner{width:40px;height:40px;border:3px solid rgba(255,255,255,.08);border-top-color:var(--primary);border-radius:50%;animation:spin 1s linear infinite;margin:0 auto 1rem}
+
+/* GRID */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.5rem}
+
+/* PRODUCT CARD */
+.product-card{background:var(--card2);border:1px solid var(--border);border-radius:18px;padding:1.4rem;position:relative;overflow:hidden;transition:transform .35s cubic-bezier(.175,.885,.32,1.275),border-color .3s,background .3s;animation:scaleIn .45s ease backwards}
+.product-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(139,92,246,.06),rgba(45,212,191,.04));opacity:0;transition:opacity .3s}
+.product-card:hover{transform:translateY(-8px);border-color:rgba(139,92,246,.4);background:rgba(30,38,55,.9)}
+.product-card:hover::before{opacity:1}
+.card-top{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:1rem}
+.cat-tag{background:rgba(139,92,246,.18);color:#c4b5fd;padding:.2rem .75rem;border-radius:999px;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em}
+.score-ring{position:relative;width:44px;height:44px}
+.score-ring svg{transform:rotate(-90deg)}
+.score-ring .score-text{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:.68rem;font-weight:800;color:var(--accent)}
+.prod-id{font-size:1rem;font-weight:700;margin-bottom:.35rem;color:var(--text)}
+.prod-price{font-size:1.6rem;font-weight:900;color:#fff;letter-spacing:-.02em}
+.prod-price span{font-size:.85rem;vertical-align:top;margin-top:.3rem;display:inline-block;color:var(--muted)}
+.popular-badge{position:absolute;top:0;right:0;background:var(--amber);color:#000;font-size:.6rem;font-weight:900;padding:.15rem .9rem;border-radius:0 18px 0 10px;letter-spacing:.05em}
+.card-footer{margin-top:.75rem;padding-top:.75rem;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center}
+.rank-label{color:var(--muted);font-size:.75rem}
+.rank-label strong{color:var(--text)}
+
+/* EMPTY STATE */
+.empty-state{grid-column:1/-1;text-align:center;padding:5rem 2rem;color:var(--muted)}
+.empty-state .icon{font-size:3rem;margin-bottom:1rem;opacity:.4}
+.empty-state p{font-size:1rem}
+
+/* HISTORY */
+.history-section{margin-top:3rem}
+.history-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem}
+.history-header h2{font-size:1rem;font-weight:700;color:var(--muted)}
+.history-list{display:flex;flex-wrap:wrap;gap:.6rem}
+.hist-chip{display:flex;align-items:center;gap:.5rem;background:var(--card2);border:1px solid var(--border);border-radius:999px;padding:.35rem .9rem;font-size:.82rem;cursor:pointer;transition:all .2s}
+.hist-chip:hover{border-color:var(--primary);color:#a78bfa}
+.hist-chip .del{color:var(--muted);font-size:.9rem;line-height:1;margin-left:.2rem}
+.hist-chip .del:hover{color:var(--red)}
+
+/* ANIMATIONS */
+@keyframes fadeDown{from{opacity:0;transform:translateY(-18px)}to{opacity:1;transform:translateY(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(.88)}to{opacity:1;transform:scale(1)}}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</head>
+<body>
+<div class="container">
+
+  <nav>
+    <div class="logo">⚡ AI RecSys</div>
+    <div class="nav-badge">Collaborative Filtering</div>
+  </nav>
+
+  <div class="hero">
+    <h1>Product Recommendation<br>Intelligence</h1>
+    <p>Personalized AI-powered recommendations built on your purchase history</p>
+  </div>
+
+  <div class="search-wrap">
+    <input type="number" id="customerId" placeholder="Enter Customer ID (e.g. 10076758)" onkeypress="if(event.key==='Enter')getRecs()">
+    <button class="btn" id="searchBtn" onclick="getRecs()">Search</button>
+  </div>
+
+  <div class="quick-ids">
+    Try: <span onclick="setQ(10076758)">10076758</span><span onclick="setQ(11250299)">11250299</span><span onclick="setQ(46913810)">46913810</span><span onclick="setQ(99999999)">New User</span>
+  </div>
+
+  <div class="controls-row">
+    <label>Results: <span id="topNVal">5</span></label>
+    <input type="range" id="topN" min="3" max="10" value="5" oninput="document.getElementById('topNVal').textContent=this.value">
+    <label>Sort by:</label>
+    <select id="sortBy" onchange="renderCards()">
+      <option value="score">Confidence Score</option>
+      <option value="price_asc">Price ↑</option>
+      <option value="price_desc">Price ↓</option>
+    </select>
+  </div>
+
+  <div class="filter-bar" id="filterBar">
+    <label>Category:</label>
+    <select id="filterCat" onchange="renderCards()"><option value="">All</option></select>
+    <label>Min $</label>
+    <input type="number" id="minPrice" placeholder="0" onchange="renderCards()">
+    <label>Max $</label>
+    <input type="number" id="maxPrice" placeholder="9999" onchange="renderCards()">
+    <button class="btn-ghost" onclick="resetFilters()">Reset</button>
+  </div>
+
+  <div class="stats-bar" id="statsBar">
+    <div class="stat-card"><div class="val" id="statCount">-</div><div class="lbl">Recommendations</div></div>
+    <div class="stat-card"><div class="val" id="statAvgPrice">-</div><div class="lbl">Avg Price</div></div>
+    <div class="stat-card"><div class="val" id="statTopCat">-</div><div class="lbl">Top Category</div></div>
+    <div class="stat-card"><div class="val" id="statAvgScore">-</div><div class="lbl">Avg Confidence</div></div>
+  </div>
+
+  <div class="chart-wrap" id="chartWrap">
+    <h3>📊 Analytics</h3>
+    <div class="chart-grid">
+      <div class="chart-box"><canvas id="catChart"></canvas></div>
+      <div class="chart-box"><canvas id="scoreChart"></canvas></div>
+    </div>
+  </div>
+
+  <div class="status-msg" id="statusMsg"></div>
+  <div class="loader" id="loader"><div class="spinner"></div><p style="color:var(--muted);font-size:.9rem">Fetching recommendations...</p></div>
+
+  <div class="grid" id="grid">
+    <div class="empty-state">
+      <div class="icon">🎯</div>
+      <p>Enter a Customer ID to see personalized recommendations</p>
+    </div>
+  </div>
+
+  <div class="history-section" id="historySection" style="display:none">
+    <div class="history-header">
+      <h2>🕒 Search History</h2>
+      <button class="btn-ghost" onclick="clearHistory()">Clear all</button>
+    </div>
+    <div class="history-list" id="historyList"></div>
+  </div>
+
+</div>
+
+<script>
+let allRecs = [];
+let catChart, scoreChart;
+let history = JSON.parse(localStorage.getItem('recsys_history') || '[]');
+
+function setQ(id){ document.getElementById('customerId').value = id; getRecs(); }
+
+function resetFilters(){
+  document.getElementById('filterCat').value='';
+  document.getElementById('minPrice').value='';
+  document.getElementById('maxPrice').value='';
+  renderCards();
+}
+
+function addHistory(id){
+  history = [id, ...history.filter(x=>x!==id)].slice(0,8);
+  localStorage.setItem('recsys_history', JSON.stringify(history));
+  renderHistory();
+}
+
+function renderHistory(){
+  const sec = document.getElementById('historySection');
+  const list = document.getElementById('historyList');
+  if(history.length===0){sec.style.display='none';return;}
+  sec.style.display='block';
+  list.innerHTML = history.map(id=>`
+    <div class="hist-chip" onclick="setQ(${id})">
+      #${id}
+      <span class="del" onclick="removeHistory(event,${id})">✕</span>
+    </div>`).join('');
+}
+
+function removeHistory(e, id){
+  e.stopPropagation();
+  history = history.filter(x=>x!==id);
+  localStorage.setItem('recsys_history', JSON.stringify(history));
+  renderHistory();
+}
+
+function clearHistory(){
+  history=[];
+  localStorage.removeItem('recsys_history');
+  renderHistory();
+}
+
+async function getRecs(){
+  const id = document.getElementById('customerId').value.trim();
+  if(!id) return;
+  const topN = document.getElementById('topN').value;
+  const btn = document.getElementById('searchBtn');
+  btn.disabled=true; btn.textContent='Searching...';
+  document.getElementById('loader').style.display='block';
+  document.getElementById('grid').innerHTML='';
+  document.getElementById('statusMsg').textContent='';
+  document.getElementById('statsBar').classList.remove('visible');
+  document.getElementById('chartWrap').classList.remove('visible');
+  document.getElementById('filterBar').classList.remove('visible');
+  try{
+    const r = await fetch(`/recommend/${id}?top_n=${topN}`);
+    const data = await r.json();
+    allRecs = data.recommendations || [];
+    addHistory(parseInt(id));
+    if(data.message){
+      const msg = document.getElementById('statusMsg');
+      msg.textContent = data.message;
+      msg.className = 'status-msg fallback-note';
+    } else {
+      const msg = document.getElementById('statusMsg');
+      msg.textContent = `✅ Personalized recommendations for customer #${id}`;
+      msg.className = 'status-msg';
+    }
+    populateFilters();
+    renderCards();
+    renderStats();
+    renderCharts();
+    document.getElementById('filterBar').classList.add('visible');
+    document.getElementById('statsBar').classList.add('visible');
+    document.getElementById('chartWrap').classList.add('visible');
+  }catch(e){
+    document.getElementById('grid').innerHTML='<div class="empty-state"><div class="icon">⚠️</div><p style="color:#ef4444">Error fetching data. Is the server running?</p></div>';
+  }
+  document.getElementById('loader').style.display='none';
+  btn.disabled=false; btn.textContent='Search';
+}
+
+function getFiltered(){
+  const cat = document.getElementById('filterCat').value;
+  const minP = parseFloat(document.getElementById('minPrice').value)||0;
+  const maxP = parseFloat(document.getElementById('maxPrice').value)||Infinity;
+  const sort = document.getElementById('sortBy').value;
+  let recs = allRecs.filter(r=>{
+    if(cat && r.category!==cat) return false;
+    if(r.price<minP || r.price>maxP) return false;
+    return true;
+  });
+  if(sort==='price_asc') recs.sort((a,b)=>a.price-b.price);
+  else if(sort==='price_desc') recs.sort((a,b)=>b.price-a.price);
+  return recs;
+}
+
+function populateFilters(){
+  const cats = [...new Set(allRecs.map(r=>r.category))].sort();
+  const sel = document.getElementById('filterCat');
+  sel.innerHTML='<option value="">All Categories</option>'+cats.map(c=>`<option>${c}</option>`).join('');
+}
+
+function renderCards(){
+  const recs = getFiltered();
+  const grid = document.getElementById('grid');
+  if(!recs.length){ grid.innerHTML='<div class="empty-state"><div class="icon">🔍</div><p>No products match your filters</p></div>'; return; }
+  const maxScore = Math.max(...recs.map(r=>r.confidence_score),1);
+  grid.innerHTML = recs.map((r,i)=>{
+    const pct = Math.round((r.confidence_score/maxScore)*100);
+    const circ = 2*Math.PI*17;
+    const dash = (pct/100)*circ;
+    return `
+    <div class="product-card" style="animation-delay:${i*.07}s">
+      ${r.is_fallback?'<div class="popular-badge">POPULAR</div>':''}
+      <div class="card-top">
+        <span class="cat-tag">${r.category}</span>
+        <div class="score-ring">
+          <svg width="44" height="44" viewBox="0 0 44 44">
+            <circle cx="22" cy="22" r="17" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="3"/>
+            <circle cx="22" cy="22" r="17" fill="none" stroke="#2dd4bf" stroke-width="3"
+              stroke-dasharray="${dash.toFixed(1)} ${circ.toFixed(1)}" stroke-linecap="round"/>
+          </svg>
+          <div class="score-text">${pct}%</div>
+        </div>
+      </div>
+      <div class="prod-id">Product #${r.product_id}</div>
+      <div class="prod-price"><span>$</span>${r.price.toFixed(2)}</div>
+      <div class="card-footer">
+        <span class="rank-label">Rank <strong>#${i+1}</strong></span>
+        <span class="rank-label">Score <strong>${r.confidence_score.toFixed(3)}</strong></span>
+      </div>
+    </div>`;
+  }).join('');
+}
+
+function renderStats(){
+  const r = allRecs;
+  if(!r.length) return;
+  document.getElementById('statCount').textContent = r.length;
+  const avg = r.reduce((s,x)=>s+x.price,0)/r.length;
+  document.getElementById('statAvgPrice').textContent = '$'+avg.toFixed(0);
+  const cats = {};
+  r.forEach(x=>cats[x.category]=(cats[x.category]||0)+1);
+  const top = Object.entries(cats).sort((a,b)=>b[1]-a[1])[0];
+  document.getElementById('statTopCat').textContent = top?top[0].slice(0,8):'—';
+  const avgS = r.reduce((s,x)=>s+x.confidence_score,0)/r.length;
+  document.getElementById('statAvgScore').textContent = (avgS*100).toFixed(0)+'%';
+}
+
+function renderCharts(){
+  const r = allRecs;
+  if(!r.length) return;
+  // Category distribution
+  const cats={};
+  r.forEach(x=>cats[x.category]=(cats[x.category]||0)+1);
+  const labels = Object.keys(cats);
+  const vals = Object.values(cats);
+  const colors=['#8b5cf6','#2dd4bf','#f59e0b','#ec4899','#22c55e','#06b6d4','#f97316','#a78bfa'];
+
+  if(catChart) catChart.destroy();
+  catChart = new Chart(document.getElementById('catChart'),{
+    type:'doughnut',
+    data:{labels,datasets:[{data:vals,backgroundColor:colors.slice(0,labels.length),borderColor:'#0a0f1e',borderWidth:3}]},
+    options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{labels:{color:'#94a3b8',font:{family:'Outfit',size:11}},position:'right'},title:{display:true,text:'Category Split',color:'#94a3b8',font:{family:'Outfit'}}}}
+  });
+
+  // Confidence scores bar
+  if(scoreChart) scoreChart.destroy();
+  scoreChart = new Chart(document.getElementById('scoreChart'),{
+    type:'bar',
+    data:{
+      labels:r.map((_,i)=>`#${i+1}`),
+      datasets:[{
+        label:'Confidence',
+        data:r.map(x=>+(x.confidence_score*100).toFixed(1)),
+        backgroundColor:'rgba(139,92,246,.7)',
+        borderColor:'#8b5cf6',
+        borderWidth:1,
+        borderRadius:6
+      }]
+    },
+    options:{
+      responsive:true,maintainAspectRatio:false,
+      scales:{
+        y:{grid:{color:'rgba(255,255,255,.05)'},ticks:{color:'#64748b',font:{family:'Outfit'}},max:100},
+        x:{grid:{display:false},ticks:{color:'#64748b',font:{family:'Outfit'}}}
+      },
+      plugins:{legend:{display:false},title:{display:true,text:'Confidence Scores (%)',color:'#94a3b8',font:{family:'Outfit'}}}
+    }
+  });
+}
+
+// Init
+renderHistory();
+</script>
+</body>
+</html>

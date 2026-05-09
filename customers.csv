@@ -1,0 +1,421 @@
+customer_id,first_name,last_name,email,segment,country,city,signup_date,loyalty_tier,total_lifetime_spend,is_newsletter_subscribed,preferred_payment,phone_verified
+95822412,Linda,Nelson,jessica.rivera867@icloud.com,Consumer,Mexico,Mexico City,2019-06-07,Bronze,1823.97,True,Credit Card,True
+24942603,Richard,Davis,sarah.jackson86@company.com,Home Office,Australia,Perth,2018-06-21,Silver,303.95,False,Crypto,True
+13356886,Anthony,Clark,christopher.moore461@icloud.com,Corporate,United States,Phoenix,2021-06-16,Bronze,389.39,True,Debit Card,True
+46913810,Sandra,Thompson,charles.ramirez94@yahoo.com,Corporate,United Kingdom,Birmingham,2022-02-02,Platinum,68.89,True,Credit Card,True
+42868828,Kimberly,Nelson,cynthia.thompson953@gmail.com,Consumer,United States,Philadelphia,2018-06-13,Bronze,386.54,False,Debit Card,False
+39958838,David,Carter,sharon.brown406@icloud.com,Consumer,United Kingdom,Birmingham,2022-01-05,Bronze,36.28,True,Credit Card,False
+28728463,Christopher,Ramirez,deborah.thomas396@gmail.com,Consumer,Canada,Calgary,2020-05-10,Bronze,99.42,True,Bank Transfer,False
+23756669,Donald,Campbell,deborah.anderson29@outlook.com,Home Office,Brazil,Salvador,2020-10-19,Platinum,1656.56,True,Credit Card,True
+83197857,Daniel,Brown,richard.rivera666@outlook.com,Corporate,United States,Chicago,2019-02-26,Silver,1707.8,False,Debit Card,True
+21668732,Barbara,Jackson,charles.rodriguez40@outlook.com,Corporate,United States,Phoenix,2021-12-19,Silver,1108.26,False,PayPal,True
+89254563,Christopher,Hill,gary.hall852@yahoo.com,Consumer,United States,New York,2024-04-12,Bronze,208.44,True,Credit Card,False
+66629388,James,Martin,gary.lewis631@gmail.com,Home Office,Australia,Sydney,2022-07-23,Silver,628.13,True,Credit Card,True
+14265799,Jason,Thompson,david.johnson263@yahoo.com,Corporate,Germany,Frankfurt,2019-09-26,Bronze,662.27,True,Credit Card,True
+13999315,Cynthia,Miller,lisa.scott963@proton.me,Consumer,United States,Philadelphia,2020-08-27,Gold,165.66,False,PayPal,True
+22575562,Gary,Torres,jeffrey.davis795@outlook.com,Consumer,United States,Philadelphia,2019-10-28,Bronze,4040.32,False,Credit Card,False
+39345092,Donna,Allen,donald.martin125@gmail.com,Consumer,France,Marseille,2019-12-27,Bronze,1906.14,True,PayPal,True
+41227216,Robert,Wilson,donald.clark655@company.com,Consumer,United States,New York,2022-08-16,Bronze,510.22,True,Credit Card,True
+77827638,Ashley,Martinez,jacob.jones114@company.com,Corporate,Mexico,Tijuana,2018-04-12,Silver,686.95,True,Credit Card,True
+90801586,Andrew,Nelson,angela.hill549@gmail.com,Consumer,France,Toulouse,2020-01-05,Silver,854.11,False,Debit Card,True
+13561597,Andrew,Walker,donald.rivera148@outlook.com,Consumer,United States,Los Angeles,2021-09-22,Bronze,57.39,False,Credit Card,True
+85329037,Jacob,Anderson,jeffrey.smith630@outlook.com,Corporate,United States,Houston,2022-08-14,Gold,494.42,True,Bank Transfer,True
+36687537,Barbara,Miller,donald.torres427@yahoo.com,Consumer,Japan,Osaka,2020-10-13,Silver,293.42,True,Bank Transfer,True
+97226012,Ashley,Thompson,david.king999@outlook.com,Consumer,United States,Houston,2020-12-28,Silver,199.95,True,Debit Card,False
+83140807,Kimberly,Scott,william.king558@icloud.com,Consumer,United States,Chicago,2019-10-15,Bronze,474.7,False,PayPal,True
+66306997,Margaret,White,john.harris895@hotmail.com,Consumer,Mexico,Monterrey,2019-03-19,Bronze,5751.55,True,Bank Transfer,False
+39587039,Jeffrey,Davis,jennifer.green397@outlook.com,Corporate,India,Bangalore,2022-04-16,Silver,1435.13,False,Credit Card,False
+70291817,Joseph,Carter,steven.mitchell17@outlook.com,Consumer,Japan,Yokohama,2018-06-08,Bronze,335.15,True,Credit Card,True
+89089901,Mark,Moore,william.thompson247@proton.me,Consumer,Australia,Adelaide,2023-04-12,Bronze,1322.26,True,Credit Card,True
+47338124,Lisa,Torres,jessica.roberts596@proton.me,Corporate,United States,Phoenix,2020-06-30,Gold,3566.1,True,Debit Card,True
+10872248,Paul,Anderson,brian.rodriguez46@outlook.com,Consumer,United States,Los Angeles,2020-03-28,Platinum,2017.39,True,Credit Card,False
+31429110,Charles,Ramirez,amanda.adams180@company.com,Corporate,Australia,Adelaide,2023-03-01,Bronze,714.48,True,PayPal,True
+66722344,Barbara,Scott,kathleen.hall491@proton.me,Consumer,United Kingdom,Leeds,2021-12-03,Bronze,306.03,False,Crypto,True
+55667651,Linda,Roberts,betty.rodriguez65@proton.me,Consumer,Canada,Montreal,2021-06-04,Silver,1537.43,True,Bank Transfer,True
+47295260,Nancy,Flores,jacob.williams301@yahoo.com,Home Office,Brazil,São Paulo,2020-07-21,Bronze,1066.55,True,PayPal,True
+30868105,Michelle,Flores,jennifer.gonzalez908@gmail.com,Home Office,United States,New York,2020-07-02,Bronze,1947.36,True,Credit Card,True
+38898923,Andrew,Baker,kevin.martin528@hotmail.com,Corporate,United Kingdom,London,2018-04-07,Bronze,1425.4,False,Bank Transfer,True
+55176955,Ryan,Adams,gary.taylor38@company.com,Consumer,United States,Philadelphia,2020-03-02,Silver,2343.65,False,PayPal,False
+23718431,Sarah,Scott,matthew.jackson366@company.com,Consumer,Canada,Calgary,2022-06-21,Silver,349.92,True,Credit Card,True
+22448136,Kathleen,Johnson,michael.adams340@outlook.com,Corporate,United States,New York,2021-09-06,Bronze,3232.05,False,Credit Card,True
+60992979,Joshua,Hill,sarah.white448@hotmail.com,Consumer,United States,New York,2021-02-15,Bronze,843.13,True,Bank Transfer,True
+22981052,Rebecca,Nelson,ryan.harris348@yahoo.com,Consumer,United States,Los Angeles,2018-10-12,Bronze,8024.97,True,Debit Card,True
+58181396,Paul,Hall,angela.hall510@outlook.com,Consumer,Germany,Frankfurt,2021-02-17,Silver,290.9,False,Debit Card,True
+56164955,Angela,Moore,paul.garcia745@hotmail.com,Consumer,Australia,Perth,2021-12-09,Bronze,5340.94,False,Bank Transfer,False
+91030736,Ryan,Johnson,david.ramirez617@company.com,Home Office,Germany,Berlin,2023-09-18,Bronze,843.44,False,PayPal,True
+45503389,David,Lopez,betty.wright301@outlook.com,Consumer,Japan,Nagoya,2022-06-26,Gold,304.39,True,PayPal,True
+15831819,Jennifer,Moore,jessica.garcia336@proton.me,Corporate,United States,Los Angeles,2024-01-06,Bronze,372.16,True,PayPal,True
+71662963,Laura,Hall,donna.martin457@icloud.com,Consumer,United States,Philadelphia,2021-09-18,Silver,452.86,False,Credit Card,True
+81971316,Carol,Carter,jeffrey.hernandez707@hotmail.com,Corporate,Brazil,Rio de Janeiro,2018-04-24,Bronze,1106.55,True,PayPal,True
+26753883,Steven,Martin,george.lewis44@proton.me,Corporate,United States,Philadelphia,2019-04-18,Bronze,1245.64,True,Debit Card,True
+60806024,Patricia,Perez,melissa.flores446@outlook.com,Consumer,Japan,Yokohama,2020-12-05,Bronze,334.14,True,PayPal,False
+20576383,Susan,Thompson,linda.jones688@proton.me,Home Office,United States,Los Angeles,2020-01-02,Silver,645.98,True,Bank Transfer,True
+84093639,Ashley,Smith,rebecca.white526@company.com,Corporate,Japan,Yokohama,2020-12-23,Gold,8696.92,True,PayPal,True
+49349722,John,Lopez,christopher.johnson147@company.com,Home Office,United States,New York,2018-06-06,Gold,5287.24,False,PayPal,True
+94374605,Paul,Martinez,ryan.williams130@gmail.com,Home Office,Brazil,Brasília,2019-03-21,Bronze,1122.81,True,PayPal,True
+93016315,Jennifer,Torres,donald.roberts661@outlook.com,Corporate,United Kingdom,Birmingham,2022-11-15,Silver,696.18,True,PayPal,True
+58537831,Daniel,Nelson,timothy.harris973@icloud.com,Home Office,Japan,Tokyo,2021-11-16,Bronze,768.19,True,Debit Card,True
+87490893,Gary,Sanchez,robert.hill158@proton.me,Consumer,United States,Chicago,2021-07-08,Bronze,1388.84,False,Credit Card,True
+35808537,Ryan,Jones,cynthia.white381@hotmail.com,Consumer,United Kingdom,Manchester,2022-11-23,Gold,194.93,True,PayPal,True
+19335534,Emily,Martinez,barbara.torres141@icloud.com,Consumer,Japan,Tokyo,2023-09-26,Bronze,488.41,True,Credit Card,True
+16150444,Betty,Mitchell,timothy.sanchez322@proton.me,Consumer,United Kingdom,Leeds,2019-04-19,Bronze,89.81,False,Credit Card,True
+98753260,Laura,Green,emily.thomas984@gmail.com,Consumer,Germany,Hamburg,2022-04-27,Bronze,1073.92,False,PayPal,True
+40587988,Nicholas,Johnson,patricia.mitchell191@hotmail.com,Consumer,France,Lyon,2024-06-19,Bronze,1446.11,False,Debit Card,True
+48840994,Susan,Garcia,stephanie.scott121@outlook.com,Corporate,Canada,Calgary,2020-02-18,Bronze,372.48,False,Crypto,False
+20709497,Gary,Mitchell,kimberly.rivera457@yahoo.com,Consumer,Germany,Berlin,2020-11-09,Silver,4397.47,True,PayPal,True
+41244663,George,King,andrew.hall939@hotmail.com,Consumer,Germany,Berlin,2018-07-01,Bronze,152.79,False,Debit Card,True
+23556182,Jason,Wilson,margaret.davis139@company.com,Corporate,Brazil,São Paulo,2022-11-22,Gold,114.75,True,PayPal,True
+61019678,Brian,Harris,barbara.lewis177@proton.me,Consumer,United States,Los Angeles,2018-01-07,Gold,870.74,False,PayPal,False
+47308985,Carol,Clark,ryan.garcia830@proton.me,Corporate,United States,Houston,2023-10-31,Bronze,2336.75,False,Credit Card,False
+70855700,Jessica,Robinson,kevin.nelson356@proton.me,Consumer,India,Mumbai,2024-01-15,Bronze,5017.63,False,Credit Card,True
+95320121,Christopher,Perez,william.scott556@outlook.com,Home Office,Brazil,Rio de Janeiro,2020-03-18,Bronze,383.5,False,Credit Card,False
+58966946,Brian,Hernandez,joshua.hernandez729@proton.me,Corporate,Canada,Ottawa,2022-01-31,Silver,2427.01,True,PayPal,True
+31831063,Jason,White,daniel.white521@yahoo.com,Consumer,Germany,Munich,2022-11-02,Bronze,635.1,True,Credit Card,True
+59684848,Angela,Martin,sarah.gonzalez812@yahoo.com,Consumer,United States,Phoenix,2018-10-14,Silver,540.69,False,Credit Card,False
+57683626,Andrew,Campbell,donald.young27@outlook.com,Corporate,United States,Philadelphia,2021-09-14,Bronze,1920.6,False,Credit Card,False
+38119557,Rebecca,Lee,deborah.robinson823@icloud.com,Corporate,Canada,Calgary,2021-07-09,Silver,1455.04,True,Crypto,True
+99949389,Robert,Roberts,thomas.flores906@gmail.com,Corporate,United States,New York,2019-05-26,Bronze,100.32,True,Credit Card,True
+45833156,Jacob,Torres,william.martin408@proton.me,Corporate,Germany,Berlin,2021-05-15,Bronze,3912.17,True,PayPal,True
+96977837,Susan,Hill,amy.king421@company.com,Consumer,United States,Philadelphia,2023-09-09,Platinum,3484.6,False,Credit Card,True
+19583482,Kevin,Garcia,jason.torres76@yahoo.com,Consumer,Japan,Yokohama,2021-06-20,Gold,313.98,False,PayPal,False
+91756179,Steven,Brown,kevin.adams76@hotmail.com,Consumer,Japan,Tokyo,2022-07-31,Bronze,1069.52,True,Credit Card,True
+95225343,Carol,Martinez,kathleen.baker530@outlook.com,Home Office,France,Toulouse,2021-08-29,Gold,1203.32,True,Credit Card,True
+32969840,Joseph,Hernandez,thomas.roberts565@proton.me,Corporate,United Kingdom,Manchester,2022-07-07,Silver,909.42,False,PayPal,True
+81691040,Rebecca,Carter,betty.roberts990@yahoo.com,Consumer,United States,Houston,2021-04-26,Gold,343.65,False,Credit Card,True
+42857966,James,Flores,laura.allen933@company.com,Consumer,Mexico,Mexico City,2024-03-20,Gold,297.1,True,Credit Card,True
+31931511,Kathleen,Brown,linda.davis531@yahoo.com,Consumer,France,Lyon,2019-06-06,Bronze,645.05,True,Credit Card,True
+72043515,Jason,Baker,joshua.hernandez166@outlook.com,Consumer,United States,Houston,2020-02-25,Bronze,2716.98,True,Credit Card,False
+60929647,Michael,Garcia,mark.thompson971@icloud.com,Corporate,India,Mumbai,2022-09-19,Bronze,1277.07,True,Credit Card,False
+46231783,Matthew,Moore,andrew.garcia257@yahoo.com,Corporate,Mexico,Mexico City,2022-04-02,Silver,426.35,True,Credit Card,True
+95899313,Timothy,Lewis,emily.rodriguez641@outlook.com,Home Office,India,Mumbai,2019-12-14,Silver,1679.14,False,Debit Card,False
+84752529,Angela,Nelson,susan.allen657@yahoo.com,Consumer,France,Marseille,2024-05-20,Bronze,21.8,False,PayPal,False
+39476249,Ryan,Ramirez,lisa.hernandez675@icloud.com,Consumer,Germany,Hamburg,2021-05-17,Bronze,2639.96,True,PayPal,False
+53524491,Michael,Young,amanda.torres43@company.com,Corporate,Canada,Montreal,2022-07-22,Gold,82.46,False,Credit Card,True
+17507864,Anthony,Hill,patricia.garcia47@proton.me,Corporate,India,Delhi,2024-02-23,Platinum,430.55,True,Bank Transfer,True
+40742311,Paul,Lewis,kimberly.adams216@company.com,Corporate,Brazil,Salvador,2018-01-02,Silver,173.54,True,Credit Card,True
+14308421,Thomas,Clark,sharon.flores655@gmail.com,Corporate,United States,Los Angeles,2021-05-29,Bronze,140.67,True,Credit Card,True
+52339391,Andrew,Moore,angela.green559@outlook.com,Consumer,United States,Philadelphia,2021-03-21,Bronze,2678.45,True,PayPal,True
+63843426,Ryan,Wilson,joshua.walker251@company.com,Corporate,United States,Philadelphia,2020-05-10,Bronze,379.46,False,Credit Card,True
+45935572,Nicholas,Carter,rebecca.martin465@gmail.com,Consumer,Mexico,Guadalajara,2022-10-27,Gold,1008.08,False,Credit Card,True
+18883684,Sarah,Allen,linda.hernandez451@hotmail.com,Consumer,Japan,Tokyo,2021-08-12,Bronze,628.73,True,PayPal,False
+38317637,Patricia,Davis,amy.robinson209@outlook.com,Consumer,United States,Phoenix,2023-03-20,Silver,1179.03,True,Bank Transfer,True
+86125617,Donald,Thompson,charles.lee883@proton.me,Consumer,Germany,Cologne,2022-12-15,Bronze,729.37,False,PayPal,True
+52235350,Christopher,Ramirez,kevin.campbell882@outlook.com,Corporate,Canada,Toronto,2022-12-17,Silver,142.65,True,Debit Card,False
+38538251,Michelle,Davis,rebecca.rodriguez779@outlook.com,Consumer,Japan,Sapporo,2020-05-25,Silver,2198.48,True,Crypto,False
+97971488,Mary,Jackson,jessica.lee248@hotmail.com,Consumer,Mexico,Guadalajara,2023-09-25,Gold,367.78,False,Credit Card,False
+77005685,Jason,Baker,sarah.moore461@yahoo.com,Home Office,Mexico,Puebla,2023-04-23,Bronze,102.73,True,Credit Card,False
+63100814,Susan,Baker,charles.miller52@outlook.com,Consumer,Canada,Montreal,2019-11-27,Bronze,397.92,True,Credit Card,True
+96282117,Mark,Nguyen,stephanie.flores429@yahoo.com,Consumer,Canada,Vancouver,2018-12-14,Bronze,4027.54,True,PayPal,False
+71586053,Joseph,Young,christopher.lee957@icloud.com,Corporate,United States,Philadelphia,2021-03-08,Gold,1845.06,False,PayPal,True
+29175900,Kathleen,King,kevin.gonzalez782@yahoo.com,Consumer,United States,Philadelphia,2023-10-13,Gold,437.74,True,Bank Transfer,True
+45551614,Sarah,Nelson,angela.allen479@hotmail.com,Consumer,Brazil,Rio de Janeiro,2021-10-04,Silver,437.42,True,Debit Card,True
+28740864,Lisa,Martin,michelle.young24@gmail.com,Consumer,Mexico,Puebla,2019-01-18,Silver,452.16,False,PayPal,True
+43101783,Angela,Williams,edward.allen469@yahoo.com,Consumer,Japan,Sapporo,2020-08-20,Silver,8039.3,True,Credit Card,True
+85345555,Donna,Anderson,sandra.nguyen362@gmail.com,Home Office,Japan,Nagoya,2021-06-25,Bronze,1051.87,False,Debit Card,True
+82340307,Paul,Sanchez,michael.jackson507@icloud.com,Corporate,United Kingdom,Manchester,2020-07-09,Gold,1114.38,True,Crypto,False
+45264581,Sharon,Hill,gary.jackson550@gmail.com,Corporate,Australia,Sydney,2020-03-26,Bronze,2290.08,False,Debit Card,True
+88461803,Amy,Brown,jessica.ramirez138@outlook.com,Home Office,India,Mumbai,2019-08-27,Bronze,885.85,True,Credit Card,True
+67503414,Gary,Smith,timothy.carter413@outlook.com,Corporate,Mexico,Guadalajara,2018-04-11,Silver,487.43,True,PayPal,False
+88320463,Dorothy,Wilson,jennifer.sanchez53@icloud.com,Consumer,United States,New York,2018-07-09,Bronze,525.52,True,Credit Card,True
+63606628,Jacob,Martin,matthew.white567@outlook.com,Home Office,Canada,Ottawa,2020-09-29,Bronze,610.38,True,Credit Card,True
+58586340,Charles,Wilson,barbara.harris517@hotmail.com,Corporate,United States,Philadelphia,2023-05-01,Silver,636.09,False,Credit Card,True
+39436733,Stephanie,Roberts,emily.flores697@icloud.com,Corporate,India,Hyderabad,2018-10-26,Bronze,1592.65,False,PayPal,True
+28566572,Matthew,Rodriguez,sarah.rodriguez999@gmail.com,Home Office,Germany,Hamburg,2023-02-09,Silver,707.92,True,Debit Card,True
+78387461,Karen,Carter,edward.white814@outlook.com,Consumer,United States,Houston,2022-08-25,Bronze,1602.26,True,Credit Card,False
+76238574,William,Taylor,timothy.carter148@yahoo.com,Consumer,France,Marseille,2024-06-15,Bronze,603.74,False,Credit Card,True
+22201654,Emily,Jackson,rebecca.allen42@gmail.com,Consumer,Germany,Munich,2020-03-07,Bronze,730.96,False,PayPal,True
+16323852,Sharon,Lee,robert.rodriguez731@outlook.com,Consumer,United States,Los Angeles,2022-04-22,Bronze,60.47,True,Credit Card,False
+24716857,Amanda,Davis,gary.king468@yahoo.com,Corporate,United States,Chicago,2023-07-18,Silver,1997.38,True,Credit Card,True
+30514014,Paul,Smith,karen.lee954@icloud.com,Home Office,France,Paris,2022-06-25,Bronze,1008.06,True,PayPal,True
+94214382,James,Young,kevin.hernandez403@icloud.com,Consumer,United Kingdom,Manchester,2020-09-26,Silver,2203.08,False,Debit Card,True
+31472420,Andrew,Mitchell,joshua.nguyen345@icloud.com,Consumer,Australia,Adelaide,2019-08-28,Silver,20.58,True,Credit Card,True
+66661351,Joshua,Ramirez,nicholas.rivera577@outlook.com,Consumer,United Kingdom,Glasgow,2018-01-23,Silver,8152.25,True,Credit Card,True
+90048665,Nicholas,Lopez,gary.johnson378@outlook.com,Consumer,Brazil,Fortaleza,2019-03-13,Platinum,562.56,True,Credit Card,True
+18526544,Lisa,Rodriguez,joseph.clark598@outlook.com,Consumer,United Kingdom,Glasgow,2022-10-08,Silver,2514.48,False,Bank Transfer,True
+61642594,Cynthia,Harris,patricia.hill486@outlook.com,Consumer,United Kingdom,Birmingham,2020-06-15,Bronze,190.97,True,Debit Card,False
+61220073,Amy,Wright,ashley.campbell53@icloud.com,Home Office,Brazil,São Paulo,2019-12-22,Bronze,1387.6,True,Debit Card,True
+89978790,George,Rivera,amy.hernandez537@proton.me,Consumer,Canada,Montreal,2023-10-23,Bronze,187.9,True,Credit Card,True
+72820592,Brian,Anderson,ronald.martinez842@proton.me,Consumer,United States,Los Angeles,2023-03-18,Silver,314.66,True,PayPal,True
+81016525,Ronald,Allen,dorothy.williams587@proton.me,Corporate,United States,Phoenix,2018-07-25,Bronze,6613.3,True,Credit Card,True
+43744231,Jacob,Scott,joseph.gonzalez20@hotmail.com,Consumer,Australia,Adelaide,2024-04-02,Silver,529.1,True,PayPal,True
+84252722,Carol,Nelson,kevin.clark156@hotmail.com,Home Office,Germany,Cologne,2020-10-17,Silver,863.44,True,Bank Transfer,True
+11540956,Matthew,Thompson,anthony.clark514@company.com,Home Office,France,Lyon,2019-05-13,Bronze,1889.53,True,PayPal,False
+25374874,Donald,Jones,gary.mitchell745@gmail.com,Consumer,United States,Philadelphia,2023-02-13,Gold,1205.7,True,Bank Transfer,True
+82070937,Stephanie,Sanchez,karen.king213@icloud.com,Consumer,United States,Houston,2019-07-01,Bronze,796.72,False,Debit Card,True
+45812670,Ashley,Mitchell,carol.nelson490@icloud.com,Consumer,United States,Chicago,2023-03-19,Bronze,1030.66,False,Credit Card,True
+96028436,Jason,Williams,ronald.lee980@yahoo.com,Consumer,United States,Philadelphia,2023-12-16,Silver,11897.68,True,Bank Transfer,True
+55657579,Jennifer,Ramirez,jacob.wright351@icloud.com,Consumer,Germany,Berlin,2024-04-08,Silver,620.71,False,Credit Card,True
+24972279,Kevin,Johnson,melissa.baker791@company.com,Corporate,Canada,Vancouver,2021-07-23,Silver,846.68,True,PayPal,True
+49392920,Gary,Robinson,kimberly.flores496@yahoo.com,Consumer,Canada,Calgary,2022-12-18,Bronze,2346.75,True,Credit Card,True
+68353204,Ronald,Jones,dorothy.moore572@outlook.com,Consumer,Brazil,Salvador,2023-08-30,Bronze,2506.47,True,Credit Card,True
+31227574,Stephanie,Lee,mark.martin790@outlook.com,Consumer,United States,New York,2022-10-14,Gold,2764.01,True,PayPal,False
+70897765,Lisa,Torres,anthony.hall722@hotmail.com,Home Office,United Kingdom,Manchester,2024-02-23,Gold,1431.5,False,Credit Card,False
+10435578,Angela,Ramirez,kevin.walker358@icloud.com,Consumer,Australia,Perth,2023-01-01,Silver,168.75,False,PayPal,False
+45351479,Robert,Torres,emily.jackson125@icloud.com,Consumer,Canada,Ottawa,2019-10-14,Bronze,4722.61,False,PayPal,False
+77187530,Thomas,Sanchez,ronald.sanchez839@outlook.com,Consumer,Germany,Berlin,2023-04-29,Silver,168.07,True,Credit Card,True
+33978249,Brian,Rivera,charles.jackson44@outlook.com,Home Office,Brazil,Fortaleza,2023-01-18,Bronze,956.39,True,Credit Card,False
+78139880,Richard,Green,david.thompson947@hotmail.com,Consumer,India,Mumbai,2020-11-27,Bronze,269.04,True,PayPal,True
+24282218,Ryan,Clark,steven.mitchell491@yahoo.com,Corporate,United States,Chicago,2020-10-09,Gold,615.87,True,Credit Card,False
+93926371,Richard,Jackson,margaret.wright278@icloud.com,Corporate,India,Bangalore,2021-02-09,Bronze,986.85,True,Debit Card,False
+50056581,Jacob,Davis,paul.rodriguez112@icloud.com,Consumer,United Kingdom,Manchester,2023-11-06,Platinum,978.12,True,Debit Card,True
+95758349,Mary,Sanchez,donald.thomas52@proton.me,Corporate,United States,Houston,2023-06-08,Bronze,1103.57,True,Bank Transfer,False
+78137358,Charles,Johnson,mark.green239@gmail.com,Consumer,Canada,Ottawa,2020-09-06,Bronze,4612.17,True,Debit Card,True
+91734598,Jason,Lee,richard.clark339@proton.me,Corporate,Japan,Nagoya,2021-01-29,Silver,1146.24,False,PayPal,True
+36697396,Lisa,Hernandez,gary.miller698@company.com,Corporate,United Kingdom,Birmingham,2022-12-07,Gold,496.22,False,Debit Card,True
+30513739,Barbara,Flores,karen.smith988@icloud.com,Corporate,United States,Phoenix,2018-11-14,Silver,2115.2,False,Credit Card,True
+60185867,Gary,Robinson,christopher.clark669@hotmail.com,Consumer,Germany,Munich,2021-03-16,Gold,2772.11,True,Credit Card,True
+31682744,Kimberly,Hall,amy.adams205@company.com,Corporate,United States,Houston,2020-08-18,Silver,152.46,True,Debit Card,True
+82394227,Amanda,White,andrew.lee293@proton.me,Consumer,United States,New York,2021-01-17,Silver,1362.23,True,PayPal,False
+81182864,Edward,Garcia,linda.roberts92@proton.me,Consumer,United States,New York,2021-10-07,Gold,1542.88,False,Debit Card,True
+10076758,David,Ramirez,ashley.wright757@proton.me,Consumer,United States,Phoenix,2021-08-02,Bronze,465.41,True,Debit Card,False
+90388981,Brian,Miller,robert.lopez428@company.com,Corporate,United States,New York,2024-01-22,Silver,3466.32,True,Bank Transfer,False
+53507489,Ronald,Thomas,daniel.williams857@hotmail.com,Corporate,United States,New York,2018-11-27,Bronze,555.54,False,Bank Transfer,False
+75579548,Kevin,Ramirez,angela.lopez960@proton.me,Consumer,Germany,Hamburg,2019-07-21,Platinum,773.32,True,PayPal,False
+12614124,Nicholas,Nguyen,donna.williams10@outlook.com,Consumer,United States,Los Angeles,2019-09-10,Platinum,540.4,True,Credit Card,True
+25014631,Robert,Sanchez,jessica.perez292@hotmail.com,Consumer,United States,New York,2020-08-05,Bronze,677.69,True,PayPal,False
+58718453,William,King,angela.rodriguez872@icloud.com,Corporate,Brazil,São Paulo,2022-04-18,Silver,178.48,True,Credit Card,False
+51273847,Donald,Garcia,kathleen.moore198@company.com,Consumer,Canada,Calgary,2019-09-18,Platinum,118.15,True,PayPal,True
+42138745,Andrew,Sanchez,joseph.perez167@proton.me,Corporate,France,Bordeaux,2020-05-26,Bronze,4507.09,True,Debit Card,True
+17774584,Ashley,Martin,jacob.adams264@proton.me,Consumer,United States,Chicago,2018-09-21,Silver,240.72,True,Debit Card,True
+42329237,Susan,Mitchell,betty.smith755@outlook.com,Home Office,United States,Philadelphia,2022-08-27,Gold,202.42,True,Credit Card,True
+86149359,Laura,Perez,donna.torres691@company.com,Consumer,United States,Philadelphia,2022-07-28,Bronze,50.2,False,Credit Card,True
+20570592,Richard,Anderson,matthew.lopez626@company.com,Consumer,United States,Phoenix,2021-09-17,Silver,308.97,True,PayPal,True
+21496211,Richard,Perez,rebecca.ramirez528@outlook.com,Consumer,United States,Houston,2024-02-01,Bronze,135.95,True,Credit Card,True
+75228535,Ryan,Roberts,susan.sanchez686@gmail.com,Home Office,United States,Houston,2023-03-24,Platinum,4771.51,True,Bank Transfer,True
+19289546,Nancy,Hernandez,betty.rodriguez489@outlook.com,Home Office,United States,Philadelphia,2022-08-31,Platinum,2234.52,False,Credit Card,False
+81498611,Joshua,Jones,dorothy.smith268@hotmail.com,Consumer,United States,Houston,2018-09-13,Platinum,291.26,True,Credit Card,True
+26879290,Patricia,Allen,donald.lewis772@outlook.com,Corporate,Canada,Toronto,2020-04-27,Silver,9926.1,True,Credit Card,True
+27232410,Jennifer,Green,brian.martin597@proton.me,Corporate,United States,Philadelphia,2022-09-17,Gold,2160.55,False,PayPal,True
+98550256,Carol,Davis,mary.taylor670@outlook.com,Corporate,United States,Phoenix,2022-05-15,Gold,450.43,False,PayPal,True
+73791320,Linda,King,donald.brown684@gmail.com,Corporate,United Kingdom,Glasgow,2018-03-22,Bronze,33.14,True,Credit Card,False
+83793389,Donna,Allen,kathleen.martin164@hotmail.com,Consumer,France,Bordeaux,2024-06-16,Gold,10395.53,False,Credit Card,True
+32162965,Melissa,Gonzalez,michelle.hall121@proton.me,Consumer,United States,Los Angeles,2022-04-08,Bronze,125.53,True,PayPal,True
+45575298,Deborah,Roberts,donna.white630@yahoo.com,Home Office,Mexico,Monterrey,2023-05-08,Silver,92.34,True,Credit Card,True
+80823176,Laura,Thompson,mark.rodriguez490@yahoo.com,Home Office,Germany,Berlin,2018-01-25,Bronze,2268.98,True,Debit Card,True
+91415657,Charles,Thompson,jacob.mitchell621@outlook.com,Corporate,United States,Chicago,2021-12-11,Bronze,12427.95,True,PayPal,False
+66792612,Dorothy,Campbell,sharon.hall563@hotmail.com,Consumer,Brazil,São Paulo,2021-05-08,Bronze,3502.13,False,Credit Card,False
+38427073,Jason,Adams,sandra.carter254@proton.me,Consumer,India,Chennai,2022-05-17,Silver,1308.57,True,Credit Card,True
+82383095,Betty,Martinez,david.king458@icloud.com,Corporate,United States,Los Angeles,2022-09-13,Bronze,1357.91,True,Crypto,True
+36998038,Nancy,Thomas,timothy.jones940@icloud.com,Home Office,United States,Los Angeles,2024-01-14,Silver,1852.14,False,PayPal,True
+51837852,Daniel,Miller,joseph.brown849@icloud.com,Home Office,Mexico,Tijuana,2024-02-15,Bronze,1653.61,False,Debit Card,True
+63551839,David,Martinez,margaret.torres550@yahoo.com,Corporate,Australia,Brisbane,2020-06-22,Bronze,932.09,True,Credit Card,True
+97225156,Ronald,Taylor,nancy.lee875@icloud.com,Corporate,United States,Houston,2023-06-23,Silver,753.74,True,PayPal,True
+60119651,Donald,Gonzalez,ryan.davis697@yahoo.com,Consumer,United States,Phoenix,2020-06-17,Gold,617.01,True,Credit Card,True
+68800797,Angela,Lopez,nicholas.garcia921@icloud.com,Consumer,United States,Philadelphia,2021-01-22,Bronze,269.14,False,PayPal,True
+79467853,Charles,Hill,cynthia.brown465@yahoo.com,Home Office,United Kingdom,London,2022-11-21,Silver,474.94,False,Crypto,False
+70597444,Ashley,Martinez,sharon.robinson578@gmail.com,Corporate,Germany,Hamburg,2023-06-13,Gold,87.22,False,Credit Card,False
+26240908,Kathleen,Carter,kathleen.baker827@outlook.com,Consumer,United States,Philadelphia,2018-04-29,Silver,591.1,True,Credit Card,True
+43273328,Steven,Carter,john.sanchez261@company.com,Consumer,Canada,Calgary,2022-05-12,Bronze,203.1,True,Credit Card,False
+40158366,Jacob,Adams,james.mitchell224@icloud.com,Corporate,Australia,Melbourne,2021-10-08,Bronze,176.92,True,Credit Card,True
+18593410,Steven,Jones,barbara.williams434@outlook.com,Consumer,United States,New York,2022-07-15,Gold,825.4,True,Credit Card,True
+55377076,Mary,Lopez,william.wright62@gmail.com,Consumer,United States,Los Angeles,2019-11-08,Bronze,3534.77,True,Credit Card,False
+12823170,Kathleen,Roberts,gary.williams294@hotmail.com,Corporate,France,Paris,2023-03-30,Gold,2002.16,False,Debit Card,False
+88961459,Andrew,Green,betty.roberts139@company.com,Corporate,Brazil,Salvador,2019-06-07,Silver,101.03,True,PayPal,False
+84346088,Christopher,Young,sharon.white913@hotmail.com,Corporate,United Kingdom,London,2023-12-28,Platinum,202.85,True,Credit Card,True
+40885476,Barbara,Robinson,cynthia.harris385@gmail.com,Consumer,United Kingdom,Leeds,2018-04-21,Gold,2056.84,False,Bank Transfer,True
+88979095,Ryan,Carter,karen.adams881@outlook.com,Corporate,United States,Phoenix,2022-06-02,Platinum,204.59,True,Credit Card,False
+39557077,George,Torres,sarah.lopez551@hotmail.com,Consumer,Canada,Ottawa,2024-04-30,Bronze,507.98,False,Crypto,True
+10965138,Joshua,Carter,thomas.campbell229@company.com,Consumer,United Kingdom,London,2018-04-22,Gold,1286.99,True,Credit Card,True
+19528530,Jeffrey,Nguyen,james.carter24@outlook.com,Corporate,United States,Chicago,2018-12-10,Bronze,208.09,True,Bank Transfer,True
+94705205,Steven,Lewis,kathleen.baker737@icloud.com,Corporate,United States,Philadelphia,2022-10-22,Silver,754.8,True,PayPal,True
+17901903,Jacob,Baker,jeffrey.wright389@company.com,Corporate,United States,Philadelphia,2019-07-10,Silver,134.18,True,Debit Card,True
+40728046,Joshua,Torres,ashley.thomas472@outlook.com,Corporate,United States,Philadelphia,2023-03-07,Gold,323.23,False,Crypto,True
+19046318,Margaret,Adams,lisa.moore194@proton.me,Corporate,United States,Philadelphia,2020-01-15,Platinum,976.27,True,Credit Card,False
+14216175,Stephanie,Green,joseph.williams829@proton.me,Consumer,United States,Los Angeles,2018-07-25,Gold,98.34,True,Crypto,True
+54349361,Amy,Flores,sharon.flores785@gmail.com,Consumer,United States,New York,2020-12-01,Bronze,1128.42,True,Credit Card,True
+19510312,Jessica,Lee,donald.wilson69@gmail.com,Consumer,United States,New York,2022-04-02,Bronze,649.65,True,Credit Card,True
+79008866,Donald,Green,robert.lewis613@proton.me,Consumer,Brazil,Rio de Janeiro,2021-09-02,Silver,1290.76,False,Credit Card,True
+41944441,Ronald,Lee,michael.thomas759@gmail.com,Home Office,Germany,Berlin,2020-05-16,Bronze,870.18,True,PayPal,True
+47376585,Melissa,Martinez,rebecca.lewis240@icloud.com,Consumer,France,Lyon,2023-02-06,Bronze,3418.54,False,Credit Card,True
+99788677,Donna,Lewis,sandra.carter885@company.com,Home Office,Australia,Perth,2021-08-31,Bronze,772.99,False,PayPal,False
+75151231,Donna,Jones,linda.rodriguez516@outlook.com,Corporate,United Kingdom,Birmingham,2021-10-14,Bronze,397.31,True,PayPal,True
+38754377,John,Walker,ashley.campbell590@outlook.com,Corporate,United States,Phoenix,2022-04-02,Bronze,770.28,False,Debit Card,False
+82374753,Edward,Lewis,carol.thomas310@yahoo.com,Consumer,United Kingdom,Glasgow,2021-02-13,Bronze,1276.6,True,Bank Transfer,True
+27758595,Emily,Green,mark.clark308@outlook.com,Corporate,Germany,Hamburg,2022-09-23,Bronze,705.31,True,PayPal,True
+86644106,Mary,Martin,linda.scott972@icloud.com,Consumer,Australia,Melbourne,2020-10-30,Bronze,698.34,True,Credit Card,True
+87337818,Michael,Moore,daniel.green696@hotmail.com,Consumer,Canada,Montreal,2018-12-02,Platinum,286.46,False,Credit Card,True
+73440831,Angela,Nguyen,angela.brown996@outlook.com,Corporate,United States,Los Angeles,2023-04-11,Bronze,300.22,False,Credit Card,False
+42614537,Andrew,Brown,ronald.king327@proton.me,Consumer,United States,Philadelphia,2018-03-21,Bronze,123.58,True,Credit Card,True
+73481353,Ashley,Thompson,sharon.clark153@outlook.com,Consumer,United States,Chicago,2024-01-19,Silver,5428.9,False,Credit Card,True
+64634663,Melissa,Allen,ronald.lopez773@icloud.com,Corporate,Germany,Berlin,2018-08-02,Bronze,149.51,True,Credit Card,False
+35556386,Mark,Jones,gary.thomas870@yahoo.com,Consumer,United Kingdom,London,2021-12-04,Platinum,289.6,True,Crypto,False
+22660194,Matthew,Martin,joshua.rivera148@company.com,Home Office,United States,Chicago,2020-07-07,Gold,280.88,True,PayPal,False
+23009833,Steven,Robinson,kathleen.brown576@hotmail.com,Home Office,Japan,Nagoya,2018-10-09,Bronze,1946.74,False,Credit Card,True
+98447167,Karen,Lewis,sharon.scott543@yahoo.com,Home Office,Germany,Hamburg,2018-06-14,Bronze,466.87,True,PayPal,False
+67854710,Richard,Williams,stephanie.thomas262@yahoo.com,Consumer,United States,Phoenix,2018-05-08,Gold,2972.89,True,Credit Card,True
+57553014,Jennifer,Brown,brian.adams81@hotmail.com,Consumer,United States,New York,2020-10-09,Platinum,296.43,True,PayPal,True
+66851760,Michelle,White,deborah.garcia549@proton.me,Home Office,United States,Chicago,2020-03-27,Silver,929.64,True,PayPal,True
+65177213,Ryan,Jackson,matthew.brown275@hotmail.com,Consumer,United States,Philadelphia,2018-03-25,Silver,244.1,True,PayPal,True
+72682989,Robert,Jones,jennifer.jones193@company.com,Home Office,United States,Phoenix,2019-09-17,Bronze,8727.02,True,PayPal,True
+17270733,Timothy,Adams,sandra.walker214@company.com,Home Office,United States,Philadelphia,2020-09-04,Platinum,159.95,False,Crypto,True
+97705310,Thomas,Garcia,brian.martin980@gmail.com,Home Office,United States,New York,2019-06-02,Bronze,964.67,True,Bank Transfer,False
+96728778,Susan,Flores,sandra.gonzalez986@proton.me,Consumer,United States,Houston,2023-04-24,Platinum,1423.01,True,PayPal,True
+23209423,Donna,Hill,sarah.mitchell773@hotmail.com,Consumer,Brazil,Salvador,2019-04-14,Silver,1092.87,True,PayPal,True
+18135295,Carol,Allen,dorothy.hall619@proton.me,Home Office,United States,Phoenix,2024-04-29,Silver,532.54,False,PayPal,True
+64038913,Sharon,Harris,anthony.sanchez938@yahoo.com,Consumer,United Kingdom,Birmingham,2020-06-11,Silver,569.19,False,Credit Card,False
+55540424,Daniel,Robinson,carol.roberts290@hotmail.com,Consumer,Canada,Toronto,2023-03-20,Bronze,701.05,True,Credit Card,True
+24665841,Margaret,Nguyen,kathleen.wright665@outlook.com,Corporate,Japan,Nagoya,2020-11-15,Bronze,557.58,False,Credit Card,True
+43374088,Thomas,Scott,michelle.taylor369@icloud.com,Home Office,United States,Phoenix,2022-02-19,Bronze,2114.67,True,PayPal,False
+35714784,Timothy,Mitchell,angela.robinson101@company.com,Corporate,Canada,Vancouver,2019-11-19,Bronze,9439.21,True,PayPal,False
+35529407,Paul,Williams,gary.carter860@outlook.com,Corporate,Japan,Yokohama,2019-04-15,Gold,340.7,True,Credit Card,True
+81979055,Nancy,Lewis,anthony.white321@hotmail.com,Consumer,Brazil,Rio de Janeiro,2019-11-02,Bronze,128.54,True,Crypto,True
+70211891,Steven,Torres,jennifer.torres885@yahoo.com,Corporate,Mexico,Monterrey,2021-06-28,Bronze,598.28,True,Bank Transfer,False
+28814949,Amy,Adams,charles.johnson268@icloud.com,Home Office,United States,New York,2019-03-19,Platinum,14700.71,False,Debit Card,True
+66623995,Donna,Gonzalez,sharon.jackson157@yahoo.com,Consumer,United States,Phoenix,2024-06-28,Gold,253.56,False,PayPal,True
+34627347,Amanda,Lee,brian.anderson389@icloud.com,Consumer,France,Paris,2018-04-16,Platinum,4754.94,False,Bank Transfer,False
+47385696,Joseph,Hill,dorothy.young564@proton.me,Home Office,India,Delhi,2021-07-01,Platinum,4980.28,True,Credit Card,True
+72092888,Kathleen,Walker,amanda.taylor782@company.com,Corporate,United Kingdom,Glasgow,2024-06-16,Bronze,342.3,True,Debit Card,True
+43528453,Barbara,Allen,nicholas.campbell658@proton.me,Corporate,United Kingdom,London,2022-03-18,Bronze,1316.56,False,Credit Card,True
+20117988,Charles,Martinez,nicholas.robinson173@proton.me,Corporate,United States,New York,2022-06-13,Gold,4694.17,True,Debit Card,True
+69476001,Mark,Brown,melissa.hernandez144@proton.me,Consumer,Australia,Sydney,2020-03-23,Silver,422.02,True,Credit Card,True
+83863413,Edward,Lewis,nicholas.lopez939@icloud.com,Consumer,United States,Los Angeles,2018-11-08,Bronze,520.98,True,Bank Transfer,False
+23141087,Timothy,Miller,linda.king35@company.com,Corporate,United States,New York,2020-09-21,Gold,330.96,False,Bank Transfer,True
+16789850,Susan,Perez,barbara.nelson50@company.com,Corporate,Canada,Calgary,2019-02-22,Bronze,196.82,True,Credit Card,True
+97529405,Edward,Rivera,james.clark141@company.com,Home Office,United Kingdom,Birmingham,2021-05-20,Bronze,305.17,True,PayPal,True
+82556484,Mary,Garcia,ashley.jones725@yahoo.com,Home Office,United States,Houston,2019-05-11,Silver,153.13,False,Crypto,True
+11980765,Kimberly,Allen,mary.wilson518@hotmail.com,Consumer,United States,Los Angeles,2024-05-07,Silver,692.91,True,PayPal,False
+22517517,Sarah,Adams,deborah.brown633@proton.me,Consumer,Germany,Munich,2018-06-18,Silver,264.02,True,Bank Transfer,True
+41726318,Jacob,Lopez,amy.nelson500@gmail.com,Corporate,United States,New York,2021-11-23,Bronze,880.55,True,PayPal,True
+32321899,Deborah,Williams,james.wright565@hotmail.com,Corporate,Germany,Cologne,2023-12-23,Gold,102.81,True,Credit Card,True
+64547971,Kimberly,Thomas,mary.johnson543@proton.me,Corporate,United States,Philadelphia,2022-10-21,Bronze,989.36,False,Credit Card,True
+75181648,Ronald,Rivera,emily.wright294@gmail.com,Corporate,United Kingdom,Leeds,2022-02-26,Bronze,1808.47,True,Credit Card,True
+74606833,Deborah,Lewis,laura.lopez110@gmail.com,Home Office,United Kingdom,Manchester,2018-10-10,Gold,60.8,True,Debit Card,False
+38688676,Jessica,Lewis,lisa.thomas197@icloud.com,Consumer,United States,Chicago,2023-09-04,Platinum,1041.97,False,Credit Card,False
+63826716,Ashley,King,steven.thompson274@company.com,Consumer,United States,Los Angeles,2021-10-29,Gold,2902.14,False,PayPal,True
+17869910,Gary,King,edward.garcia383@hotmail.com,Consumer,United States,Houston,2018-02-21,Gold,155.78,False,PayPal,True
+32097220,Patricia,Flores,jacob.torres250@proton.me,Corporate,United States,Philadelphia,2022-09-17,Silver,4949.72,True,PayPal,False
+60864911,Carol,Hernandez,mark.martin701@company.com,Consumer,Japan,Yokohama,2023-07-01,Silver,1099.73,True,Bank Transfer,False
+10289289,Mark,White,david.adams879@proton.me,Consumer,United States,Chicago,2019-03-09,Bronze,285.43,False,Crypto,True
+62401521,William,White,robert.garcia416@hotmail.com,Corporate,Mexico,Mexico City,2022-11-11,Bronze,622.09,False,PayPal,True
+45594951,Kathleen,Jackson,ronald.scott488@gmail.com,Consumer,United States,Phoenix,2022-01-23,Bronze,1299.83,True,Debit Card,True
+71070189,Joshua,Harris,mary.hall176@gmail.com,Corporate,France,Marseille,2023-02-27,Bronze,728.66,True,Debit Card,True
+48285503,Jason,Clark,angela.ramirez661@company.com,Consumer,Australia,Sydney,2019-09-19,Silver,1269.66,True,PayPal,False
+66775103,Joseph,Roberts,brian.torres879@gmail.com,Consumer,Germany,Cologne,2022-11-19,Silver,220.34,False,Crypto,True
+84593961,Karen,Perez,jennifer.anderson217@company.com,Corporate,Canada,Toronto,2019-12-23,Bronze,815.04,True,Credit Card,True
+98834863,Jennifer,Baker,gary.moore48@gmail.com,Consumer,Canada,Vancouver,2023-11-08,Bronze,121.94,True,Credit Card,False
+75319931,Robert,Hill,emily.wright578@proton.me,Consumer,United States,Los Angeles,2021-01-11,Silver,582.03,True,Bank Transfer,False
+30776478,Joshua,Brown,robert.lopez952@company.com,Corporate,India,Chennai,2024-01-14,Bronze,224.82,False,PayPal,False
+35487660,Angela,Green,kevin.johnson985@yahoo.com,Corporate,Mexico,Mexico City,2023-06-04,Gold,275.16,False,Bank Transfer,False
+49823450,Joseph,Adams,charles.carter841@proton.me,Consumer,Japan,Nagoya,2023-03-20,Silver,2931.62,True,Bank Transfer,True
+39219319,Richard,Perez,edward.jones307@yahoo.com,Corporate,United States,New York,2022-11-20,Silver,2464.08,False,Credit Card,True
+17849494,Donald,Jones,donald.torres855@company.com,Consumer,Australia,Perth,2021-01-04,Silver,1381.56,False,Bank Transfer,True
+87736262,Karen,Perez,stephanie.baker919@icloud.com,Consumer,India,Bangalore,2021-08-13,Gold,179.33,True,PayPal,True
+82772208,Stephanie,Miller,brian.harris774@proton.me,Corporate,United States,Chicago,2020-10-02,Bronze,455.01,True,PayPal,True
+18181586,Jacob,Scott,karen.hall742@gmail.com,Corporate,United States,Chicago,2018-12-21,Silver,2851.83,True,PayPal,True
+52091325,Deborah,Baker,george.brown101@hotmail.com,Corporate,Australia,Sydney,2021-02-16,Silver,788.44,False,Bank Transfer,True
+17672593,Sharon,Harris,ashley.jones349@icloud.com,Corporate,United Kingdom,Glasgow,2023-01-21,Bronze,10755.75,True,Credit Card,False
+16729990,Lisa,Jackson,edward.roberts335@gmail.com,Home Office,Mexico,Puebla,2020-09-25,Gold,1066.33,True,PayPal,True
+88406989,Sharon,Taylor,paul.lewis503@yahoo.com,Consumer,United States,New York,2023-03-19,Gold,837.53,False,Debit Card,False
+73993471,Richard,Campbell,melissa.scott964@hotmail.com,Consumer,Mexico,Monterrey,2024-05-23,Silver,459.0,True,Debit Card,True
+77491435,Nicholas,Nelson,laura.lopez697@icloud.com,Corporate,United States,Los Angeles,2022-04-02,Gold,780.75,False,Debit Card,True
+81286543,Jason,Hill,ronald.garcia791@icloud.com,Consumer,United States,Chicago,2021-10-09,Gold,553.93,True,Credit Card,True
+31130263,Emily,Martinez,donna.thomas731@gmail.com,Consumer,United States,Phoenix,2018-04-28,Silver,1555.78,True,Credit Card,True
+17634247,Robert,Perez,david.moore158@hotmail.com,Consumer,Mexico,Monterrey,2023-07-18,Gold,2096.54,False,Credit Card,True
+78159587,Deborah,Garcia,lisa.mitchell399@outlook.com,Consumer,France,Bordeaux,2021-08-24,Silver,259.0,False,Debit Card,False
+20752378,Sandra,Nguyen,timothy.miller94@gmail.com,Home Office,United Kingdom,Manchester,2020-01-15,Silver,134.63,True,Credit Card,True
+34941004,Ryan,Nelson,michelle.lewis369@company.com,Corporate,United States,Houston,2023-06-21,Silver,73.45,False,Credit Card,True
+19196777,Ryan,Martinez,paul.miller136@gmail.com,Corporate,Brazil,Brasília,2020-05-18,Gold,1223.65,False,Crypto,True
+89864260,Donald,Thompson,betty.ramirez460@icloud.com,Consumer,Canada,Ottawa,2021-12-24,Bronze,176.97,True,Credit Card,True
+19121552,Timothy,Martin,jason.miller27@gmail.com,Consumer,Mexico,Puebla,2020-11-24,Gold,50.23,False,Crypto,False
+41568532,Richard,Adams,melissa.scott96@icloud.com,Consumer,Canada,Vancouver,2021-10-26,Gold,1060.29,True,Debit Card,False
+64193837,Deborah,Hall,carol.harris13@outlook.com,Consumer,United States,Philadelphia,2021-02-19,Bronze,13247.97,True,Debit Card,True
+26090908,Melissa,Nelson,jason.harris798@gmail.com,Corporate,Canada,Ottawa,2021-02-05,Gold,660.31,True,Credit Card,True
+86460539,Linda,Sanchez,dorothy.torres534@yahoo.com,Corporate,United States,Los Angeles,2024-03-26,Bronze,1819.27,False,Credit Card,True
+43046464,Edward,Rodriguez,ronald.hernandez143@outlook.com,Corporate,Australia,Melbourne,2018-02-11,Bronze,733.77,False,Debit Card,False
+87701200,Emily,Hill,joshua.moore505@yahoo.com,Consumer,United Kingdom,London,2023-10-18,Silver,590.71,True,Bank Transfer,True
+89795010,Matthew,Rivera,william.hernandez446@outlook.com,Home Office,United States,Houston,2020-02-22,Bronze,2003.98,True,Debit Card,False
+15334035,Sarah,Garcia,sharon.martin496@company.com,Corporate,Brazil,São Paulo,2018-12-17,Gold,469.5,True,Credit Card,False
+93131979,Jacob,Martin,barbara.white258@yahoo.com,Corporate,Canada,Vancouver,2020-09-15,Gold,916.78,True,Debit Card,True
+21003626,Susan,Scott,angela.hill632@yahoo.com,Corporate,United Kingdom,Glasgow,2022-07-23,Silver,978.52,False,Debit Card,False
+66267415,Sandra,Harris,jacob.miller139@outlook.com,Consumer,Brazil,Brasília,2023-06-25,Bronze,298.36,False,Debit Card,True
+98231132,John,Adams,james.sanchez341@company.com,Consumer,Germany,Berlin,2024-03-24,Bronze,2187.36,True,Debit Card,True
+88339168,Michael,Perez,ronald.perez451@outlook.com,Consumer,United States,Chicago,2020-09-11,Silver,539.18,False,Bank Transfer,True
+85863473,Brian,Rodriguez,laura.adams998@icloud.com,Corporate,India,Mumbai,2023-05-05,Platinum,268.57,True,PayPal,False
+80166708,Dorothy,Nelson,karen.martin329@icloud.com,Consumer,Germany,Frankfurt,2023-07-04,Silver,1266.25,False,Credit Card,False
+52462441,Thomas,Hall,margaret.walker322@yahoo.com,Consumer,United States,Philadelphia,2023-01-10,Bronze,226.29,False,PayPal,True
+44999379,Anthony,Mitchell,edward.lee299@proton.me,Consumer,United States,Philadelphia,2018-03-12,Silver,688.02,True,Credit Card,False
+37415205,William,Baker,nicholas.torres801@yahoo.com,Consumer,Mexico,Monterrey,2019-01-17,Silver,657.9,True,PayPal,True
+99889098,Anthony,King,carol.harris288@company.com,Home Office,Germany,Berlin,2021-04-20,Gold,2448.12,False,PayPal,False
+52169044,Sandra,Garcia,edward.white117@icloud.com,Corporate,United Kingdom,Manchester,2020-06-26,Bronze,1175.72,True,Credit Card,True
+42035886,Ashley,Adams,margaret.nguyen559@yahoo.com,Consumer,Brazil,Fortaleza,2022-07-15,Gold,645.46,True,Credit Card,True
+45650176,Brian,Nelson,patricia.campbell473@proton.me,Consumer,Australia,Melbourne,2020-09-23,Silver,1774.58,True,Credit Card,True
+63121477,Charles,Ramirez,anthony.lewis817@outlook.com,Consumer,United States,Houston,2021-06-08,Platinum,3527.16,True,Debit Card,False
+27566185,James,Allen,william.clark690@hotmail.com,Consumer,United States,Houston,2022-02-20,Bronze,1299.03,True,Bank Transfer,False
+96637649,Emily,White,karen.green311@yahoo.com,Consumer,United States,New York,2023-04-23,Silver,673.46,False,Credit Card,True
+50264926,Charles,Johnson,steven.nelson158@proton.me,Consumer,Australia,Melbourne,2024-03-17,Platinum,137.8,False,Crypto,True
+71367643,Thomas,White,jeffrey.harris76@hotmail.com,Consumer,United States,Philadelphia,2023-12-15,Bronze,185.28,True,PayPal,False
+52436584,Steven,Martin,amy.nguyen411@icloud.com,Corporate,United Kingdom,Birmingham,2021-11-09,Platinum,461.15,False,Credit Card,True
+19736572,Daniel,Lopez,sharon.wright38@company.com,Corporate,Australia,Sydney,2022-10-09,Silver,320.08,True,Credit Card,True
+11250299,Joseph,Wilson,timothy.hall917@company.com,Consumer,Brazil,São Paulo,2024-03-04,Bronze,531.46,False,PayPal,False
+71510041,Patricia,Perez,david.miller788@yahoo.com,Consumer,United States,Los Angeles,2021-09-16,Bronze,711.93,False,Debit Card,True
+93370583,Thomas,Roberts,melissa.hernandez663@icloud.com,Corporate,Mexico,Tijuana,2021-12-12,Silver,1255.93,True,Debit Card,True
+85563727,Mary,Young,jennifer.torres661@proton.me,Consumer,United States,Houston,2023-02-02,Bronze,611.19,False,Credit Card,True
+23419256,Melissa,Gonzalez,rebecca.carter340@company.com,Home Office,Mexico,Monterrey,2021-01-14,Silver,1192.49,True,Credit Card,False
+19832887,Donald,Anderson,laura.miller11@gmail.com,Corporate,United States,Houston,2021-06-09,Bronze,718.65,True,PayPal,True
+82160068,Carol,Rodriguez,kimberly.anderson523@proton.me,Consumer,Canada,Toronto,2020-10-26,Silver,62.14,False,Credit Card,False
+38609087,John,Martinez,mark.lewis384@hotmail.com,Consumer,Mexico,Tijuana,2020-08-02,Bronze,215.46,True,Credit Card,True
+77898694,Daniel,Jones,kathleen.roberts696@icloud.com,Corporate,United States,New York,2019-05-10,Gold,559.53,True,Credit Card,True
+45594597,Kimberly,Jackson,lisa.thompson26@hotmail.com,Consumer,United States,Phoenix,2020-02-28,Platinum,155.77,True,Debit Card,True
+27778019,Michael,Miller,jessica.jackson426@gmail.com,Corporate,France,Lyon,2021-07-16,Platinum,1366.37,False,Bank Transfer,False
+56843172,Thomas,Allen,joseph.campbell146@outlook.com,Home Office,France,Toulouse,2019-05-05,Silver,4175.13,True,PayPal,True
+19233013,Sharon,Roberts,michelle.perez467@company.com,Corporate,Germany,Berlin,2024-01-04,Bronze,2871.28,True,Bank Transfer,False
+42787299,Joseph,Wright,anthony.king495@outlook.com,Consumer,France,Bordeaux,2020-01-29,Gold,514.85,False,Credit Card,True
+59597086,William,Mitchell,gary.miller449@proton.me,Corporate,United Kingdom,Glasgow,2020-02-24,Bronze,3979.34,False,PayPal,True
+48250360,Gary,King,cynthia.lee69@outlook.com,Consumer,United States,New York,2020-06-05,Bronze,795.05,True,Credit Card,True
+31172421,Cynthia,Williams,jennifer.rivera118@gmail.com,Corporate,United States,Houston,2023-06-07,Bronze,443.85,True,PayPal,False
+68812137,Timothy,Nelson,amanda.adams112@proton.me,Home Office,United States,Philadelphia,2021-02-06,Silver,318.59,True,Crypto,True
+82909480,Jessica,Perez,nancy.mitchell250@icloud.com,Consumer,Brazil,Rio de Janeiro,2023-11-19,Gold,462.68,True,PayPal,True
+50603163,Cynthia,Roberts,daniel.scott164@outlook.com,Home Office,Germany,Munich,2021-03-05,Silver,417.46,True,Credit Card,True
+92097999,Mark,Flores,jeffrey.robinson238@company.com,Home Office,Canada,Montreal,2019-02-16,Bronze,816.07,False,PayPal,False
+97775215,Jennifer,Rodriguez,rebecca.green189@yahoo.com,Consumer,Canada,Montreal,2020-03-06,Bronze,806.49,False,Credit Card,True
+80993218,Joshua,Hill,laura.sanchez30@proton.me,Consumer,India,Bangalore,2021-04-28,Platinum,667.58,True,Bank Transfer,False
+11049999,Jacob,Harris,margaret.lewis607@hotmail.com,Consumer,United States,Houston,2020-07-20,Bronze,1123.64,True,PayPal,True
+99639081,Patricia,Martinez,stephanie.smith722@yahoo.com,Consumer,Germany,Hamburg,2022-01-18,Silver,2776.03,False,PayPal,True
+84437458,Linda,Hernandez,anthony.moore771@proton.me,Consumer,United Kingdom,Birmingham,2020-01-05,Bronze,2078.63,True,PayPal,True
+50181935,Amy,Lopez,william.torres105@company.com,Corporate,Germany,Frankfurt,2021-05-23,Gold,111.96,False,PayPal,False
+99038526,Rebecca,Hall,betty.white334@yahoo.com,Consumer,United States,Chicago,2018-02-27,Silver,31.04,True,Credit Card,False
+23903144,Jeffrey,Roberts,jacob.davis269@proton.me,Consumer,Brazil,Rio de Janeiro,2023-12-28,Bronze,2040.98,True,Debit Card,True
+28024248,Jessica,Flores,nicholas.king990@proton.me,Corporate,India,Mumbai,2019-06-03,Bronze,128.99,False,Credit Card,True
+45496015,Nicholas,Hernandez,kevin.hill398@icloud.com,Consumer,United Kingdom,Manchester,2021-01-28,Silver,507.9,True,Debit Card,True
+25492573,Ryan,Campbell,edward.nguyen117@outlook.com,Corporate,France,Lyon,2018-07-06,Silver,163.34,False,Debit Card,True
+24366125,Barbara,Lewis,melissa.robinson633@yahoo.com,Consumer,India,Chennai,2018-08-12,Bronze,76.53,True,Debit Card,True
+84252420,David,Williams,joshua.flores605@gmail.com,Consumer,France,Paris,2024-03-16,Platinum,1273.79,True,PayPal,True
+30863865,Carol,Clark,karen.lee121@yahoo.com,Corporate,United States,Los Angeles,2021-04-11,Bronze,1654.06,False,PayPal,True
+46553958,Charles,White,michelle.davis188@outlook.com,Corporate,United Kingdom,London,2019-06-02,Bronze,333.01,True,Credit Card,True
+47816686,William,Baker,charles.allen398@hotmail.com,Home Office,Germany,Munich,2023-07-04,Platinum,29.69,False,Debit Card,True
+91178885,Thomas,Campbell,karen.torres393@hotmail.com,Corporate,Canada,Calgary,2019-02-25,Bronze,345.33,True,Credit Card,False
+38270233,Emily,Thomas,betty.young651@icloud.com,Corporate,Australia,Perth,2018-02-20,Silver,1064.4,True,PayPal,True
+56020613,Carol,Lewis,daniel.scott171@hotmail.com,Consumer,India,Bangalore,2024-06-09,Bronze,112.77,False,Credit Card,True
+37326368,Ronald,Flores,andrew.rodriguez192@outlook.com,Consumer,India,Hyderabad,2021-03-10,Bronze,828.84,True,Credit Card,False
+95125977,Donna,Jackson,cynthia.flores55@company.com,Corporate,Canada,Toronto,2023-04-07,Platinum,653.03,True,PayPal,True
+45431319,Jacob,Carter,melissa.smith497@yahoo.com,Corporate,United States,Phoenix,2023-05-15,Bronze,1332.95,True,Credit Card,True
+77834855,Laura,Mitchell,matthew.harris987@icloud.com,Home Office,Japan,Yokohama,2022-12-10,Gold,767.77,True,Debit Card,True
+75569635,Richard,Lewis,angela.clark702@hotmail.com,Consumer,Mexico,Guadalajara,2021-10-27,Bronze,206.92,True,Credit Card,True
+43704923,Joseph,Anderson,sharon.rivera861@hotmail.com,Consumer,United States,Houston,2020-01-26,Bronze,2795.83,False,Credit Card,True
+16818112,Sandra,Wright,nicholas.hernandez85@icloud.com,Corporate,India,Bangalore,2018-07-30,Bronze,549.92,False,PayPal,True
+22388090,Laura,Thomas,patricia.carter226@outlook.com,Consumer,Brazil,Salvador,2020-10-31,Silver,643.7,False,Credit Card,False
+95132217,Cynthia,Martin,robert.moore231@icloud.com,Home Office,United Kingdom,Birmingham,2023-05-11,Bronze,217.04,False,Credit Card,True
+66851377,Ashley,Walker,andrew.hernandez800@hotmail.com,Home Office,Germany,Berlin,2019-04-13,Gold,390.75,False,Debit Card,True
+47135391,Jason,Gonzalez,angela.scott524@gmail.com,Consumer,Canada,Toronto,2018-09-25,Silver,230.04,False,Credit Card,True
+15917225,Amanda,White,joseph.moore794@icloud.com,Corporate,United States,Los Angeles,2022-06-30,Platinum,540.48,True,Bank Transfer,True
+10475894,Jacob,Baker,timothy.wright843@company.com,Corporate,United States,Philadelphia,2023-07-08,Bronze,5187.72,False,Credit Card,True
+54769200,Rebecca,Torres,jennifer.carter737@hotmail.com,Consumer,Mexico,Monterrey,2018-10-31,Gold,128.22,False,Credit Card,False
+27558317,Sharon,Lewis,sandra.ramirez105@proton.me,Home Office,United States,Philadelphia,2024-06-21,Gold,95.94,True,Debit Card,True
+95511909,Richard,Robinson,dorothy.martin896@gmail.com,Consumer,United States,Philadelphia,2018-08-08,Gold,3887.04,True,Credit Card,True
+45159040,Kevin,Roberts,cynthia.taylor357@company.com,Corporate,Canada,Ottawa,2019-09-14,Gold,517.4,True,Credit Card,True
+31687165,Jeffrey,Jackson,susan.lewis887@gmail.com,Consumer,United Kingdom,London,2019-09-04,Gold,298.01,True,Credit Card,True
+69302158,Kevin,Roberts,donald.wilson831@proton.me,Home Office,India,Delhi,2024-04-24,Silver,2316.67,False,Credit Card,False
+84045292,Steven,Harris,george.rivera625@proton.me,Consumer,United States,Chicago,2021-05-29,Bronze,321.58,True,Bank Transfer,True
+67403166,Deborah,Allen,jeffrey.hernandez631@yahoo.com,Consumer,United States,Los Angeles,2018-12-15,Bronze,5950.39,True,Credit Card,True
+85283645,Lisa,King,anthony.wilson825@gmail.com,Home Office,Australia,Sydney,2020-10-13,Platinum,1500.44,False,Debit Card,True
+11297845,Gary,Clark,george.wright288@icloud.com,Consumer,Canada,Vancouver,2019-05-01,Silver,370.37,True,Bank Transfer,False
+25015458,William,Hernandez,nancy.lee721@outlook.com,Consumer,United States,Chicago,2024-04-04,Gold,8855.29,True,PayPal,True
+20099059,Susan,Gonzalez,donna.torres274@company.com,Home Office,Canada,Calgary,2022-09-01,Silver,321.55,True,Bank Transfer,True
+30005727,David,Hill,richard.rodriguez986@company.com,Home Office,United States,Phoenix,2020-07-13,Bronze,1620.54,False,Credit Card,False
+83227889,Susan,Rodriguez,jason.brown284@company.com,Corporate,United States,New York,2023-11-11,Bronze,952.56,False,Crypto,True
+14835614,Laura,Taylor,thomas.hall887@yahoo.com,Corporate,United Kingdom,Birmingham,2022-04-08,Silver,3171.91,True,Credit Card,True
+59555330,Richard,Brown,dorothy.martinez729@outlook.com,Consumer,Canada,Montreal,2023-01-20,Bronze,4332.12,False,Debit Card,True
+88183110,Deborah,Adams,dorothy.carter864@proton.me,Consumer,India,Delhi,2022-12-19,Bronze,691.18,True,PayPal,True
+84158663,Thomas,Walker,edward.young146@icloud.com,Consumer,United States,New York,2021-05-02,Silver,269.32,False,Credit Card,True
+29876811,Linda,White,paul.green425@hotmail.com,Corporate,Germany,Frankfurt,2022-10-23,Bronze,1155.13,False,PayPal,True
+67684996,Brian,Scott,cynthia.jones649@company.com,Corporate,Germany,Frankfurt,2021-06-04,Silver,294.93,False,Debit Card,True
